@@ -47,8 +47,10 @@
       const s = document.createElement("script");
       s.src = "https://platform.twitter.com/widgets.js";
       s.async = true;
-      s.onload = () => twttr.ready(t => ids.forEach(id =>
-        t.widgets.createTweet(id, document.getElementById("posts"), { theme: "light", align: "center", dnt: true })));
+      s.onload = () => twttr.ready(t => ids.forEach(id => {
+        const box = document.getElementById("posts").appendChild(document.createElement("div"));
+        t.widgets.createTweet(id, box, { theme: "light", align: "center", dnt: true });
+      }));
       document.body.appendChild(s);
     }
   </script>
