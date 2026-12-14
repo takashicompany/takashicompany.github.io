@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#fefefe"/>
+  <g stroke="#040000" stroke-width="12.5" stroke-linejoin="round" stroke-linecap="round" fill="#fcd1ae">
+    <g id="hoodie" fill="#838184">
+      <path id="body" d="M87 410 L92 341 Q98 270 199 270 Q300 270 306 341 L311 410Z"/>
+      <ellipse id="hood" cx="199" cy="275" rx="84" ry="71"/>
+      <path id="collar" stroke-linejoin="miter" fill="#fcd1ae" d="M154 287 L199 332 L244 287Z"/>
+      <g stroke-width="7">
+        <line x1="179" y1="331.5" x2="179" y2="379.5"/>
+        <line x1="219" y1="331.5" x2="219" y2="379.5"/>
+      </g>
+    </g>
+
+    <g id="ear">
+      <circle cx="114" cy="199" r="28"/>
+      <path fill="none" d="M115 186 Q96 199 115 212"/>
+    </g>
+    <use xlink:href="#ear" transform="translate(400 0) scale(-1 1)"/>
+    <path id="face" d="M111.5 190 Q111.5 175 117 159 C128 42 272 42 283 159 Q288.5 175 288.5 190
+      C288 249 263 307 200 307 S112 249 111.5 190Z"/>
+    <g fill="#040000" stroke="none">
+      <path id="beard" d="M150 285 Q166 291 183 293 L200 281 L217 293 Q234 291 250 285
+        Q232 309 200 309 T150 285Z"/>
+      <path id="hair" d="M105 179 L98 168 A64 64 0 0 1 115 70
+        A37 37 0 0 1 167 37 A37 37 0 0 1 226 39
+        C259 24 297 46 297 81 Q311 95 308 116 Q322 116 335 105
+        Q331 126 313 136 Q311 152 299 161 L295 179 L277 168
+        C257 165 231 169 220 146 A31.5 31.5 0 0 1 176 104
+        A58 58 0 0 0 123 159 L120 176Z"/>
+    </g>
+
+    <g fill="none">
+      <path id="bridge" stroke-width="7" d="M193 179 Q200 173 207 179"/>
+      <g stroke-width="9" stroke-linecap="butt">
+        <path id="nose" d="M184 221.5 L200 229 L216 221.5"/>
+        <path id="mouth" d="M169 247 L178 252.5 H222 L231 247"/>
+      </g>
+      <g id="eye">
+        <ellipse id="lens-white" stroke="none" fill="#ffffff" cx="162" cy="185.5" rx="31" ry="21.5"/>
+        <line id="brow" x1="139" y1="158" x2="186" y2="162"/>
+        <line stroke-width="7" x1="116" y1="178" x2="132" y2="184"/>
+        <ellipse stroke-width="9" cx="162" cy="185.5" rx="31" ry="21.5"/>
+        <rect stroke="none" fill="#040000" x="159" y="171" width="14" height="24" rx="7"/>
+      </g>
+      <use xlink:href="#eye" transform="translate(400 0) scale(-1 1)"/>
+    </g>
+  </g>
+</svg>

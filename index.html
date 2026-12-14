@@ -4,12 +4,53 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>takashicompany</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; }
+    body { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; background: #f2f3f5; color: #1d1d1f; padding: 24px;
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", sans-serif; }
+    .card { background: #fff; border-radius: 16px; padding: 40px 36px; width: 100%; max-width: 360px; text-align: center;
+      box-shadow: 0 1px 3px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.04); }
+    .avatar { width: 80px; height: 80px; border-radius: 50%; display: block; margin: 0 auto 18px; border: 1px solid #e5e5ea; }
+    h1 { font-size: 20px; font-weight: 600; }
+    p { margin-top: 6px; color: #86868b; font-size: 14px; }
+    .links { margin-top: 28px; display: grid; gap: 10px; }
+    a { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 11px; border: 1px solid #e5e5ea;
+      border-radius: 10px; color: #1d1d1f; text-decoration: none; font-size: 14px; transition: background .15s; }
+    a:hover { background: #f5f5f7; }
+    .posts { width: 100%; max-width: 550px; margin-top: 24px; }
+    .posts:empty { display: none; }
+    .posts > * { margin: 0 auto 12px !important; }
+  </style>
 </head>
 <body>
-  <p>Hello, this is takashicompany.</p>
-  <ul>
-    <li><a href="https://x.com/takashicompany" target="_blank" rel="noopener">X (@takashicompany)</a></li>
-    <li><a href="https://www.facebook.com/takashicompany" target="_blank" rel="noopener">Facebook</a></li>
-  </ul>
+  <div class="card">
+    <img class="avatar" src="takashi.svg" alt="takashicompany">
+    <h1>takashicompany</h1>
+    <div class="links">
+      <a href="https://x.com/takashicompany" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+      <a href="https://www.facebook.com/takashicompany" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/></svg> Facebook</a>
+      <a href="https://github.com/takashicompany" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> GitHub</a>
+      <a href="https://zenn.dev/takashicompany" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M.264 23.771h4.984c.264 0 .498-.147.645-.352L19.614.874c.176-.293-.029-.645-.381-.645h-4.72c-.235 0-.44.117-.557.323L.03 23.361c-.088.176.029.41.234.41zM17.445 23.419l6.479-10.408c.205-.323-.029-.733-.41-.733h-4.691c-.176 0-.352.088-.44.235l-6.655 10.643c-.176.264.029.616.352.616h4.779c.234-.001.468-.118.586-.353z"/></svg> Zenn</a>
+      <a href="https://takashicompany.booth.pm" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg> BOOTH</a>
+    </div>
+  </div>
+  <!-- 埋め込むポスト: X のポストの URL をここに並べる（空なら何も表示しない） -->
+  <section class="posts" id="posts"></section>
+  <script>
+    const POSTS = [
+      "https://x.com/takashicompany/status/2131336214603276763",
+      "https://x.com/takashicompany/status/2108485517063139511",
+      "https://x.com/takashicompany/status/2091165180688539901",
+    ];
+    const ids = POSTS.map(u => (u.match(/status\/(\d+)/) || [])[1]).filter(Boolean);
+    if (ids.length) {
+      const s = document.createElement("script");
+      s.src = "https://platform.twitter.com/widgets.js";
+      s.async = true;
+      s.onload = () => twttr.ready(t => ids.forEach(id =>
+        t.widgets.createTweet(id, document.getElementById("posts"), { theme: "light", align: "center", dnt: true })));
+      document.body.appendChild(s);
+    }
+  </script>
 </body>
 </html>
